@@ -314,12 +314,15 @@
   .card-main {
     flex: 1;
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: space-between;
     gap: 12px;
     padding: 14px 15px 15px;
   }
-  .card-info { flex: 1; min-width: 0; }
+  .card-info {
+    flex: 1; min-width: 0;
+    display: flex; flex-direction: column; align-items: flex-start;
+  }
   .card-title-link {
     font-size: 1.08rem;
     font-weight: 800;
@@ -343,6 +346,7 @@
   }
   .domain-tag {
     display: inline-flex; align-items: center; gap: 5px;
+    margin-top: auto;
     padding: 3px 8px;
     background: var(--cream);
     border: 2px solid #000;
